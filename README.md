@@ -11,8 +11,8 @@
 > * **Open Governance & Civic Data Suite (This Repository — `VEHICLE-OD`):** Implements Layer 5 Governed Admissibility (`P_K`), Layer 6 Clean Orbital Corridors, and the 2035–2100 Future Sky Scenario Explorer.
 
 ## Live Interactive 3D Deployment & Open Data
-* **Live 3D Orbital & Governance Platform:** https://vehiclesystemslab.com
-* **Archived v1.0 Active-Only Map:** https://vehiclesystemslab.com
+* **Live 3D Orbital & Governance Platform:** https://vehiclesystemslab.com/vehicle-odi.html
+* **Archived v1.0 Active-Only Map:** https://vehiclesystemslab.com/vehicle-odi-v1-legacy.html
 * **Downloadable Open Dataset:** `odi_open_governance_dataset.csv` (250 top high-tension LEO objects audited with SHA-256 verification and orbital decay estimates)
 
 ## Reproducibility
